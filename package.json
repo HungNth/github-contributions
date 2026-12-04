@@ -1,0 +1,14 @@
+{
+  "name": "github-contributions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily GitHub contributions calendar snapshot published as Schema v1 JSON.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
